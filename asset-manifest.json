@@ -1,0 +1,2915 @@
+{
+  "name": "Going Balls",
+  "slug": "going-balls",
+  "entryUrl": "https://lagged.com/games/going-balls-v2/",
+  "capturedAt": "2026-07-22T10:10:31.778Z",
+  "navigationError": null,
+  "assets": [
+    {
+      "url": "https://lagged.com/games/going-balls-v2/",
+      "file": "index.html",
+      "bytes": 5749,
+      "status": 200,
+      "type": "document",
+      "contentType": "text/html"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/lagged-sdk.conf.js",
+      "file": "lagged-sdk.conf.js",
+      "bytes": 441,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript"
+    },
+    {
+      "url": "https://lagged.com/js/v4/lagged.js",
+      "file": "js/v4/lagged.js",
+      "bytes": 14679,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript"
+    },
+    {
+      "url": "https://lagged.com/api/rev-share/base.css",
+      "file": "api/rev-share/base.css",
+      "bytes": 349,
+      "status": 200,
+      "type": "stylesheet",
+      "contentType": "text/css"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/fonts/font_rounded.ttf",
+      "file": "assets/fonts/font_rounded.ttf",
+      "bytes": 139648,
+      "status": 200,
+      "type": "font",
+      "contentType": "font/ttf"
+    },
+    {
+      "url": "https://lagged.com/925q/",
+      "file": "925q/index.html",
+      "bytes": 477581,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_game_icon.png",
+      "file": "assets/textures/spr_game_icon.png",
+      "bytes": 56570,
+      "status": 200,
+      "type": "image",
+      "contentType": "image/webp"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/game.bundle.js",
+      "file": "game.bundle.js",
+      "bytes": 1928054,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript"
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/i/1786990?ers=3",
+      "file": "_external/fundingchoicesmessages.google.com/i/1786990",
+      "bytes": 225352,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/f/AGSKWxWg6X7RivuklN2CcgkTld05QjNxzXiGwVXoIVYOyBz0hkWcgwKFZozXW6hgR-Ubpsq7KpSy_UeiY9Kc1-_XtwciuBi1aFSTnXPE5m9gCiOwDN4J73UsDE4aQsAxwNMf5gqNnMScXA==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzg0NzE1MDE0LDE4OTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly9sYWdnZWQuY29tL2dhbWVzL2dvaW5nLWJhbGxzLXYyLyIsbnVsbCxbWzgsIjE1cEdqY2l6S2ZRIl0sWzksImVuLVVTIl0sWzE4LCJbW1tudWxsLDk5Nl1dXSJdLFszNSwiMTc4NDcxNTAxNCJdLFsxOSwiMiJdLFsxNywiWzBdIl0sWzI0LCIiXSxbMjUsIltbOTUzNDAyNTMsOTUzNDAyNTVdXSJdLFsyOSwiZmFsc2UiXV1d",
+      "file": "_external/fundingchoicesmessages.google.com/f/AGSKWxWg6X7RivuklN2CcgkTld05QjNxzXiGwVXoIVYOyBz0hkWcgwKFZozXW6hgR-Ubpsq7KpSy_UeiY9Kc1-_XtwciuBi1aFSTnXPE5m9gCiOwDN4J73UsDE4aQsAxwNMf5gqNnMScXA==",
+      "bytes": 1965,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://connectid.analytics.yahoo.com/connectId-gpt.js",
+      "file": "_external/connectid.analytics.yahoo.com/connectId-gpt.js",
+      "bytes": 8729,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript"
+    },
+    {
+      "url": "https://cdn.mgaru.dev/static/myGaruStandalone.js",
+      "file": "_external/cdn.mgaru.dev/static/myGaruStandalone.js",
+      "bytes": 2733,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript"
+    },
+    {
+      "url": "https://dmp.im-apps.net/secure-signal/provider.js",
+      "file": "_external/dmp.im-apps.net/secure-signal/provider.js",
+      "bytes": 4890,
+      "status": 200,
+      "type": "script",
+      "contentType": "text/javascript"
+    },
+    {
+      "url": "https://ads.pubmatic.com/AdServer/js/google-esp.js",
+      "file": "_external/ads.pubmatic.com/AdServer/js/google-esp.js",
+      "bytes": 9612,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript"
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/f/AGSKWxVRJyQ2VIgEtBOqyynOKHDHIp9CKT91YhTTfltlzY3uZTVwjIrr3CWkFRrc9D_ukfxAbL5dBQdCswGzx7RtJ_5iLlujSbM1HcA207h9BzTjRysWG05WQJAuiq59ucEGD4hr4oj0wQ==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzg0NzE1MDE0LDI3NzAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsOV0sbnVsbCwyLG51bGwsImVuIl0sImh0dHBzOi8vbGFnZ2VkLmNvbS9nYW1lcy9nb2luZy1iYWxscy12Mi8iLG51bGwsW1s4LCIxNXBHamNpektmUSJdLFs5LCJlbi1VUyJdLFsxOCwiW1tbbnVsbCw5OTZdXV0iXSxbMzUsIjE3ODQ3MTUwMTQiXSxbMTksIjIiXSxbMTcsIlswXSJdLFsyNCwiIl0sWzI1LCJbWzk1MzQwMjUzLDk1MzQwMjU1XV0iXSxbMjksImZhbHNlIl1dXQ",
+      "file": "_external/fundingchoicesmessages.google.com/f/AGSKWxVRJyQ2VIgEtBOqyynOKHDHIp9CKT91YhTTfltlzY3uZTVwjIrr3CWkFRrc9D_ukfxAbL5dBQdCswGzx7RtJ_5iLlujSbM1HcA207h9BzTjRysWG05WQJAuiq59ucEGD4hr4oj0wQ==",
+      "bytes": 9164,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://cdn.id5-sync.com/api/1.0/esp.js",
+      "file": "_external/cdn.id5-sync.com/api/1.0/esp.js",
+      "bytes": 121105,
+      "status": 200,
+      "type": "script",
+      "contentType": "text/javascript;charset=utf-8"
+    },
+    {
+      "url": "https://oa.openxcdn.net/esp.js",
+      "file": "_external/oa.openxcdn.net/esp.js",
+      "bytes": 32437,
+      "status": 200,
+      "type": "script",
+      "contentType": "text/javascript"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/prebid/shared-id/pubcid.js/docs/pubcid.min.js",
+      "file": "_external/cdn.jsdelivr.net/gh/prebid/shared-id/pubcid.js/docs/pubcid.min.js",
+      "bytes": 382,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://static.criteo.net/js/ld/publishertag.ids.js",
+      "file": "_external/static.criteo.net/js/ld/publishertag.ids.js",
+      "bytes": 42696,
+      "status": 200,
+      "type": "script",
+      "contentType": "text/javascript"
+    },
+    {
+      "url": "https://sync6.im-apps.net/9001/pid?ref=null&page=https://lagged.com/games/going-balls-v2/",
+      "file": "_external/sync6.im-apps.net/9001/pid",
+      "bytes": 20,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://gum.criteo.com/syncframe?origin=publishertagids&topUrl=lagged.com&gdpr=0&gdpr_consent=",
+      "file": "_external/gum.criteo.com/syncframe",
+      "bytes": 12662,
+      "status": 200,
+      "type": "document",
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://invstatic101.creativecdn.com/encrypted-signals/encrypted-tag-g.js",
+      "file": "_external/invstatic101.creativecdn.com/encrypted-signals/encrypted-tag-g.js",
+      "bytes": 2729,
+      "status": 200,
+      "type": "script",
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://mug.criteo.com/sid?cpp=QQ1alXxocEw5c0dDT2ZFUFhSOVUrYXN0N21FeDFsczF4bDB5SHJMb2Roclo0U2JvUCtkSGdYdGJhTVhRQU1Ta3ZJT1dRR0xVeFlYcXc4citYdVJVWXp3TTM4M0U1M3dkTDhWVHFodXhFWTJ3eHhjS3RoYmQ1RFRyR29iMVBudGtMUWxuTThXZ2ZjVklJYmtONVR5ZzBxdUtaclVMYlA4TjZTaENhekxIRkdOQWNFKzUwK1F5ZjY5eTNucFRSeGtjT0V6YlhrY29Ed0ZORmJWU2RHZG8weTM5bUlZL2l2NlVQOEIrRjFmZGZyZW03T2xVSnhrRzFyakhIdkxKRWxmdWJnS3B0M3hsd3I1ZThJaTFkUzhQbVpPL2prbzRQclEzVElFWVVVTlV6Z3dQL2hKZz18&cppv=2",
+      "file": "_external/mug.criteo.com/sid",
+      "bytes": 427,
+      "status": 200,
+      "type": "fetch",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "url": "https://ident.mygaru.com/v2/id",
+      "file": "_external/ident.mygaru.com/v2/id",
+      "bytes": 206,
+      "status": 200,
+      "type": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/f/AGSKWxVFVpmM32ElaP27kYinfso5OmIS8Lvw9Q2VdmcUw2ZVxTGgljNxC6rHSZF0I6kszV1224jtoneSJCU6KH7TStrEcok6oUyyWmU1pJwDpGgt2BLaApvNqAekuxX8-srGhIlzTu5m173llGrAOw8moiw-S73nKrzpdvxV-DtbE8JmWj-n_RedwpqloZ14/__inlineads./adw./smallad-.net/noidadx//sponsored_top.",
+      "file": "_external/fundingchoicesmessages.google.com/f/AGSKWxVFVpmM32ElaP27kYinfso5OmIS8Lvw9Q2VdmcUw2ZVxTGgljNxC6rHSZF0I6kszV1224jtoneSJCU6KH7TStrEcok6oUyyWmU1pJwDpGgt2BLaApvNqAekuxX8-srGhIlzTu5m173llGrAOw8moiw-S73nKrzpdvxV-DtbE8JmWj-n_RedwpqloZ14/__inlineads./adw./smallad-.net/noidadx/sponsored_top.",
+      "bytes": 54,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/f/AGSKWxUxBt6f0gXBNBo4pflcflF-A-hRUErpHbrudILpIHVnK_dNE9e7gIf4Jff3t_Nm1HVgcr1hcpz2_DfXgH040RMlJ5OSPr0I_zaVRbLP9JnrCKvaONHMRSIYTVh_udwBlUdp2Zwqzg==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzg0NzE1MDE1LDQ4MDAwMDAwXSxudWxsLG51bGwsbnVsbCxbbnVsbCxbNyw5LDZdLG51bGwsMixudWxsLCJlbiIsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLDFdLCJodHRwczovL2xhZ2dlZC5jb20vZ2FtZXMvZ29pbmctYmFsbHMtdjIvIixudWxsLFtbOCwiMTVwR2pjaXpLZlEiXSxbOSwiZW4tVVMiXSxbMTgsIltbW251bGwsOTk2XV1dIl0sWzM1LCIxNzg0NzE1MDE0Il0sWzE5LCIyIl0sWzE3LCJbMF0iXSxbMjQsIiJdLFsyNSwiW1s5NTM0MDI1Myw5NTM0MDI1NV1dIl0sWzI5LCJmYWxzZSJdXV0",
+      "file": "_external/fundingchoicesmessages.google.com/f/AGSKWxUxBt6f0gXBNBo4pflcflF-A-hRUErpHbrudILpIHVnK_dNE9e7gIf4Jff3t_Nm1HVgcr1hcpz2_DfXgH040RMlJ5OSPr0I_zaVRbLP9JnrCKvaONHMRSIYTVh_udwBlUdp2Zwqzg==",
+      "bytes": 3240,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/bottom.jpg",
+      "file": "assets/textures/bottom.jpg",
+      "bytes": 57768,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/4side.jpg",
+      "file": "assets/textures/4side.jpg",
+      "bytes": 131558,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_ball.json",
+      "file": "assets/materials/mat_ball.json",
+      "bytes": 2531,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_ball_003.json",
+      "file": "assets/materials/mat_ball_003.json",
+      "bytes": 2492,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_ball_004.json",
+      "file": "assets/materials/mat_ball_004.json",
+      "bytes": 2524,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_gate_001.json",
+      "file": "assets/materials/mat_gate_001.json",
+      "bytes": 2600,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_ball_obstacle_001.json",
+      "file": "assets/materials/mat_ball_obstacle_001.json",
+      "bytes": 2510,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_ball_006.json",
+      "file": "assets/materials/mat_ball_006.json",
+      "bytes": 2534,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_ball_005.json",
+      "file": "assets/materials/mat_ball_005.json",
+      "bytes": 2531,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_ball_002.json",
+      "file": "assets/materials/mat_ball_002.json",
+      "bytes": 2492,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_platform_jump_001.json",
+      "file": "assets/materials/mat_platform_jump_001.json",
+      "bytes": 2548,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_box_obstacle_001.json",
+      "file": "assets/materials/mat_box_obstacle_001.json",
+      "bytes": 2549,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_road_001.json",
+      "file": "assets/materials/mat_road_001.json",
+      "bytes": 2592,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_panel_direction_001.json",
+      "file": "assets/materials/mat_panel_direction_001.json",
+      "bytes": 2552,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_road_002.json",
+      "file": "assets/materials/mat_road_002.json",
+      "bytes": 2612,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/tex_road_bridge_001.json",
+      "file": "assets/materials/tex_road_bridge_001.json",
+      "bytes": 2482,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ball_001.mapping.json",
+      "file": "assets/models/model_ball_001.mapping.json",
+      "bytes": 64,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_gate_001_teleport.json",
+      "file": "assets/materials/mat_gate_001_teleport.json",
+      "bytes": 2596,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_road_003.json",
+      "file": "assets/materials/mat_road_003.json",
+      "bytes": 2626,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/materials/mat_items_001.json",
+      "file": "assets/materials/mat_items_001.json",
+      "bytes": 2524,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ball_003.mapping.json",
+      "file": "assets/models/model_ball_003.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ball_002.mapping.json",
+      "file": "assets/models/model_ball_002.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ball_004.mapping.json",
+      "file": "assets/models/model_ball_004.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ball_obstacle_001.mapping.json",
+      "file": "assets/models/model_ball_obstacle_001.mapping.json",
+      "bytes": 77,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_box_obstacle_001.mapping.json",
+      "file": "assets/models/model_box_obstacle_001.mapping.json",
+      "bytes": 76,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ball_005.mapping.json",
+      "file": "assets/models/model_ball_005.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ball_006.mapping.json",
+      "file": "assets/models/model_ball_006.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_key_001.mapping.json",
+      "file": "assets/models/model_key_001.mapping.json",
+      "bytes": 69,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_coin_001.mapping.json",
+      "file": "assets/models/model_coin_001.mapping.json",
+      "bytes": 69,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_finish_001.mapping.json",
+      "file": "assets/models/model_finish_001.mapping.json",
+      "bytes": 123,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_barrier_001.mapping.json",
+      "file": "assets/models/model_barrier_001.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_obstacle_hammerhead_001.mapping.json",
+      "file": "assets/models/model_obstacle_hammerhead_001.mapping.json",
+      "bytes": 69,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_002.mapping.json",
+      "file": "assets/models/model_pipe_002.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_001.mapping.json",
+      "file": "assets/models/model_pipe_001.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_panel_direction_001.mapping.json",
+      "file": "assets/models/model_panel_direction_001.mapping.json",
+      "bytes": 79,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_003.mapping.json",
+      "file": "assets/models/model_pipe_003.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_004.mapping.json",
+      "file": "assets/models/model_pipe_004.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_007.mapping.json",
+      "file": "assets/models/model_pipe_007.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_004_B.mapping.json",
+      "file": "assets/models/model_pipe_004_B.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_011_A.mapping.json",
+      "file": "assets/models/model_pipe_011_A.mapping.json",
+      "bytes": 36,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_010.mapping.json",
+      "file": "assets/models/model_pipe_010.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_012.mapping.json",
+      "file": "assets/models/model_pipe_012.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_011_B.mapping.json",
+      "file": "assets/models/model_pipe_011_B.mapping.json",
+      "bytes": 36,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_013.mapping.json",
+      "file": "assets/models/model_pipe_013.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_014.mapping.json",
+      "file": "assets/models/model_pipe_014.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_016.mapping.json",
+      "file": "assets/models/model_pipe_016.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_018.mapping.json",
+      "file": "assets/models/model_pipe_018.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_019.mapping.json",
+      "file": "assets/models/model_pipe_019.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_020.mapping.json",
+      "file": "assets/models/model_pipe_020.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_021_A.mapping.json",
+      "file": "assets/models/model_pipe_021_A.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_023_A.mapping.json",
+      "file": "assets/models/model_pipe_023_A.mapping.json",
+      "bytes": 36,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_022_B.mapping.json",
+      "file": "assets/models/model_pipe_022_B.mapping.json",
+      "bytes": 36,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_021_B.mapping.json",
+      "file": "assets/models/model_pipe_021_B.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_024.mapping.json",
+      "file": "assets/models/model_pipe_024.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_030.mapping.json",
+      "file": "assets/models/model_pipe_030.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_025.mapping.json",
+      "file": "assets/models/model_pipe_025.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_028.mapping.json",
+      "file": "assets/models/model_pipe_028.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_029.mapping.json",
+      "file": "assets/models/model_pipe_029.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_039.mapping.json",
+      "file": "assets/models/model_pipe_039.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_039_B.mapping.json",
+      "file": "assets/models/model_pipe_039_B.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_033.mapping.json",
+      "file": "assets/models/model_pipe_033.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_042_B.mapping.json",
+      "file": "assets/models/model_pipe_042_B.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_043.mapping.json",
+      "file": "assets/models/model_pipe_043.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_042.mapping.json",
+      "file": "assets/models/model_pipe_042.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_044.mapping.json",
+      "file": "assets/models/model_pipe_044.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_27.mapping.json",
+      "file": "assets/models/model_pipe_27.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_head.mapping.json",
+      "file": "assets/models/model_pipe_head.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_platform_001.mapping.json",
+      "file": "assets/models/model_platform_001.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_corner_002.mapping.json",
+      "file": "assets/models/model_pipe_corner_002.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/ballSkin.json",
+      "file": "assets/jsons/ballSkin.json",
+      "bytes": 1471,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ring_001.mapping.json",
+      "file": "assets/models/model_ring_001.mapping.json",
+      "bytes": 69,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_platform_jump_001.mapping.json",
+      "file": "assets/models/model_platform_jump_001.mapping.json",
+      "bytes": 77,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_platform_life_bonus_001.mapping.json",
+      "file": "assets/models/model_platform_life_bonus_001.mapping.json",
+      "bytes": 69,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_001.mapping.json",
+      "file": "assets/models/model_road_001.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_002.mapping.json",
+      "file": "assets/models/model_road_002.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_006.mapping.json",
+      "file": "assets/models/model_road_006.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_007.mapping.json",
+      "file": "assets/models/model_road_007.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_004.mapping.json",
+      "file": "assets/models/model_road_004.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_008_B.mapping.json",
+      "file": "assets/models/model_road_008_B.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_003.mapping.json",
+      "file": "assets/models/model_road_003.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_010.mapping.json",
+      "file": "assets/models/model_road_010.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_008_A.mapping.json",
+      "file": "assets/models/model_road_008_A.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_015.mapping.json",
+      "file": "assets/models/model_road_015.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_011.mapping.json",
+      "file": "assets/models/model_road_011.mapping.json",
+      "bytes": 36,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_012.mapping.json",
+      "file": "assets/models/model_road_012.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_013.mapping.json",
+      "file": "assets/models/model_road_013.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_014.mapping.json",
+      "file": "assets/models/model_road_014.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_016.mapping.json",
+      "file": "assets/models/model_road_016.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_019.mapping.json",
+      "file": "assets/models/model_road_019.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_021.mapping.json",
+      "file": "assets/models/model_road_021.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_018.mapping.json",
+      "file": "assets/models/model_road_018.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_022.mapping.json",
+      "file": "assets/models/model_road_022.mapping.json",
+      "bytes": 36,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_023.mapping.json",
+      "file": "assets/models/model_road_023.mapping.json",
+      "bytes": 36,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_024.mapping.json",
+      "file": "assets/models/model_road_024.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_025.mapping.json",
+      "file": "assets/models/model_road_025.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_044_B.mapping.json",
+      "file": "assets/models/model_pipe_044_B.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_031.mapping.json",
+      "file": "assets/models/model_road_031.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_026.mapping.json",
+      "file": "assets/models/model_road_026.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_028.mapping.json",
+      "file": "assets/models/model_road_028.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/audios/sfx_click.mp3",
+      "file": "assets/audios/sfx_click.mp3",
+      "bytes": 4070,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/cubemaps/cm_skybox.json",
+      "file": "assets/cubemaps/cm_skybox.json",
+      "bytes": 245,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_029.mapping.json",
+      "file": "assets/models/model_road_029.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_034.mapping.json",
+      "file": "assets/models/model_road_034.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_030.mapping.json",
+      "file": "assets/models/model_road_030.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_036.mapping.json",
+      "file": "assets/models/model_road_036.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_032.mapping.json",
+      "file": "assets/models/model_road_032.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_038.mapping.json",
+      "file": "assets/models/model_road_038.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_035.mapping.json",
+      "file": "assets/models/model_road_035.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_039.mapping.json",
+      "file": "assets/models/model_road_039.mapping.json",
+      "bytes": 36,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_041.mapping.json",
+      "file": "assets/models/model_road_041.mapping.json",
+      "bytes": 36,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_037.mapping.json",
+      "file": "assets/models/model_road_037.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_040.mapping.json",
+      "file": "assets/models/model_road_040.mapping.json",
+      "bytes": 36,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_043.mapping.json",
+      "file": "assets/models/model_road_043.mapping.json",
+      "bytes": 36,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_043_B.mapping.json",
+      "file": "assets/models/model_road_043_B.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_044.mapping.json",
+      "file": "assets/models/model_road_044.mapping.json",
+      "bytes": 68,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/adsConfig.json",
+      "file": "assets/jsons/adsConfig.json",
+      "bytes": 305,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_boost_002.mapping.json",
+      "file": "assets/models/model_road_boost_002.mapping.json",
+      "bytes": 114,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/levelData.json",
+      "file": "assets/jsons/levelData.json",
+      "bytes": 704,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_042.mapping.json",
+      "file": "assets/models/model_road_042.mapping.json",
+      "bytes": 36,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_bridge_001.mapping.json",
+      "file": "assets/models/model_road_bridge_001.mapping.json",
+      "bytes": 75,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_static_obstacle_bump.mapping.json",
+      "file": "assets/models/model_static_obstacle_bump.mapping.json",
+      "bytes": 69,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map10.json",
+      "file": "assets/jsons/map10.json",
+      "bytes": 19721,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map11.json",
+      "file": "assets/jsons/map11.json",
+      "bytes": 24059,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map12.json",
+      "file": "assets/jsons/map12.json",
+      "bytes": 13892,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map1.json",
+      "file": "assets/jsons/map1.json",
+      "bytes": 10441,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map15.json",
+      "file": "assets/jsons/map15.json",
+      "bytes": 23961,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map13.json",
+      "file": "assets/jsons/map13.json",
+      "bytes": 22660,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map14.json",
+      "file": "assets/jsons/map14.json",
+      "bytes": 21953,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map16.json",
+      "file": "assets/jsons/map16.json",
+      "bytes": 20060,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map17.json",
+      "file": "assets/jsons/map17.json",
+      "bytes": 26199,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map18.json",
+      "file": "assets/jsons/map18.json",
+      "bytes": 25492,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map19.json",
+      "file": "assets/jsons/map19.json",
+      "bytes": 36422,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map2.json",
+      "file": "assets/jsons/map2.json",
+      "bytes": 19323,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map20.json",
+      "file": "assets/jsons/map20.json",
+      "bytes": 32618,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map3.json",
+      "file": "assets/jsons/map3.json",
+      "bytes": 21117,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map7.json",
+      "file": "assets/jsons/map7.json",
+      "bytes": 21664,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/fonts/font_rounded.json",
+      "file": "assets/fonts/font_rounded.json",
+      "bytes": 21930,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map4.json",
+      "file": "assets/jsons/map4.json",
+      "bytes": 13074,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map5.json",
+      "file": "assets/jsons/map5.json",
+      "bytes": 19843,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map8.json",
+      "file": "assets/jsons/map8.json",
+      "bytes": 17492,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/audios/sfx_collide_checkPoint.mp3",
+      "file": "assets/audios/sfx_collide_checkPoint.mp3",
+      "bytes": 35637,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/audios/sfx_coin.mp3",
+      "file": "assets/audios/sfx_coin.mp3",
+      "bytes": 15304,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/audios/sfx_collide_pipe.mp3",
+      "file": "assets/audios/sfx_collide_pipe.mp3",
+      "bytes": 8504,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/audios/sfx_hitBox.mp3",
+      "file": "assets/audios/sfx_hitBox.mp3",
+      "bytes": 21698,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/mapTest.json",
+      "file": "assets/jsons/mapTest.json",
+      "bytes": 9856,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map9.json",
+      "file": "assets/jsons/map9.json",
+      "bytes": 17984,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/map6.json",
+      "file": "assets/jsons/map6.json",
+      "bytes": 17659,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/audios/sfx_respawn.mp3",
+      "file": "assets/audios/sfx_respawn.mp3",
+      "bytes": 24526,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/audios/sfx_key.mp3",
+      "file": "assets/audios/sfx_key.mp3",
+      "bytes": 14614,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/audios/sfx_collide_floor.mp3",
+      "file": "assets/audios/sfx_collide_floor.mp3",
+      "bytes": 5049,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/audios/sfx_rolling_bridge.mp3",
+      "file": "assets/audios/sfx_rolling_bridge.mp3",
+      "bytes": 8193,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/audios/sfx_rolling_floor.mp3",
+      "file": "assets/audios/sfx_rolling_floor.mp3",
+      "bytes": 35723,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/audios/sfx_rolling_pipe.mp3",
+      "file": "assets/audios/sfx_rolling_pipe.mp3",
+      "bytes": 29576,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/audios/sfx_wingame.mp3",
+      "file": "assets/audios/sfx_wingame.mp3",
+      "bytes": 151632,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_011_A.glb",
+      "file": "assets/models/model_pipe_011_A.glb",
+      "bytes": 21636,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_011_B.glb",
+      "file": "assets/models/model_pipe_011_B.glb",
+      "bytes": 23296,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/jsons/externalLibraries.json",
+      "file": "assets/jsons/externalLibraries.json",
+      "bytes": 1904034,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_023_A.glb",
+      "file": "assets/models/model_pipe_023_A.glb",
+      "bytes": 7772,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_022_B.glb",
+      "file": "assets/models/model_pipe_022_B.glb",
+      "bytes": 7772,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_022.glb",
+      "file": "assets/models/model_road_022.glb",
+      "bytes": 11312,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_041.glb",
+      "file": "assets/models/model_road_041.glb",
+      "bytes": 14540,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_023.glb",
+      "file": "assets/models/model_road_023.glb",
+      "bytes": 11308,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_011.glb",
+      "file": "assets/models/model_road_011.glb",
+      "bytes": 26968,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_040.glb",
+      "file": "assets/models/model_road_040.glb",
+      "bytes": 6552,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_043.glb",
+      "file": "assets/models/model_road_043.glb",
+      "bytes": 8228,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_042.glb",
+      "file": "assets/models/model_road_042.glb",
+      "bytes": 9884,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_039.glb",
+      "file": "assets/models/model_road_039.glb",
+      "bytes": 8088,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202607160101&st=env&sjk=5149641761080889",
+      "file": "_external/ep1.adtrafficquality.google/getconfig/sodar",
+      "bytes": 17310,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/json; charset=UTF-8"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_button_reward_ads.png",
+      "file": "assets/textures/spr_button_reward_ads.png",
+      "bytes": 9360,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_button_claim_x2.png",
+      "file": "assets/textures/spr_button_claim_x2.png",
+      "bytes": 13340,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_button_reward_ads_ball.png",
+      "file": "assets/textures/spr_button_reward_ads_ball.png",
+      "bytes": 10526,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_button_continue.png",
+      "file": "assets/textures/spr_button_continue.png",
+      "bytes": 2930,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_circle_white.png",
+      "file": "assets/textures/spr_circle_white.png",
+      "bytes": 969,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_frame_continue.png",
+      "file": "assets/textures/spr_frame_continue.png",
+      "bytes": 4515,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_coin.png",
+      "file": "assets/textures/spr_coin.png",
+      "bytes": 9971,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_frame_level_complete.png",
+      "file": "assets/textures/spr_frame_level_complete.png",
+      "bytes": 477,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_frame_setting.png",
+      "file": "assets/textures/spr_frame_setting.png",
+      "bytes": 8630,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_frame_green.png",
+      "file": "assets/textures/spr_frame_green.png",
+      "bytes": 1753,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_frame_reward.png",
+      "file": "assets/textures/spr_frame_reward.png",
+      "bytes": 12014,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_frame_reward_inner.png",
+      "file": "assets/textures/spr_frame_reward_inner.png",
+      "bytes": 2335,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_hand.png",
+      "file": "assets/textures/spr_hand.png",
+      "bytes": 7527,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_arrow.png",
+      "file": "assets/textures/spr_icon_arrow.png",
+      "bytes": 780,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_ball_001.png",
+      "file": "assets/textures/spr_icon_ball_001.png",
+      "bytes": 63438,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_glow_effect.png",
+      "file": "assets/textures/spr_glow_effect.png",
+      "bytes": 127005,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_frame_tutorial.png",
+      "file": "assets/textures/spr_frame_tutorial.png",
+      "bytes": 206,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_ball.png",
+      "file": "assets/textures/spr_icon_ball.png",
+      "bytes": 2247,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_back.png",
+      "file": "assets/textures/spr_icon_back.png",
+      "bytes": 523,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_frame_lv_false.png",
+      "file": "assets/textures/spr_frame_lv_false.png",
+      "bytes": 34312,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_ball_003.png",
+      "file": "assets/textures/spr_icon_ball_003.png",
+      "bytes": 76347,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_ball_002.png",
+      "file": "assets/textures/spr_icon_ball_002.png",
+      "bytes": 39897,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_ball_004.png",
+      "file": "assets/textures/spr_icon_ball_004.png",
+      "bytes": 62461,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_ball_005.png",
+      "file": "assets/textures/spr_icon_ball_005.png",
+      "bytes": 47572,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_ball_006.png",
+      "file": "assets/textures/spr_icon_ball_006.png",
+      "bytes": 50157,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_ball_dead.png",
+      "file": "assets/textures/spr_icon_ball_dead.png",
+      "bytes": 2616,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_ball_select.png",
+      "file": "assets/textures/spr_icon_ball_select.png",
+      "bytes": 29922,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_check.png",
+      "file": "assets/textures/spr_icon_check.png",
+      "bytes": 912,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_ball_003.jpg",
+      "file": "assets/textures/tex_ball_003.jpg",
+      "bytes": 51748,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_ball_005.jpg",
+      "file": "assets/textures/tex_ball_005.jpg",
+      "bytes": 8667,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_ball_004.jpg",
+      "file": "assets/textures/tex_ball_004.jpg",
+      "bytes": 35719,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_ball_006.jpg",
+      "file": "assets/textures/tex_ball_006.jpg",
+      "bytes": 48085,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_ball_obstacle_001.jpg",
+      "file": "assets/textures/tex_ball_obstacle_001.jpg",
+      "bytes": 37864,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_box_obstacle_001.jpg",
+      "file": "assets/textures/tex_box_obstacle_001.jpg",
+      "bytes": 9803,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_finish_001_emissive.jpg",
+      "file": "assets/textures/tex_finish_001_emissive.jpg",
+      "bytes": 44715,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_finish_001.jpg",
+      "file": "assets/textures/tex_finish_001.jpg",
+      "bytes": 73101,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_items.jpg",
+      "file": "assets/textures/tex_items.jpg",
+      "bytes": 84589,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_platform_jump_001.jpg",
+      "file": "assets/textures/tex_platform_jump_001.jpg",
+      "bytes": 27072,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_road_bridge_001.jpg",
+      "file": "assets/textures/tex_road_bridge_001.jpg",
+      "bytes": 36872,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_chest_open.png",
+      "file": "assets/textures/spr_icon_chest_open.png",
+      "bytes": 6457,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/top.jpg",
+      "file": "assets/textures/top.jpg",
+      "bytes": 65745,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_chest_close.png",
+      "file": "assets/textures/spr_icon_chest_close.png",
+      "bytes": 7564,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_coin_reward.png",
+      "file": "assets/textures/spr_icon_coin_reward.png",
+      "bytes": 8115,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_key.png",
+      "file": "assets/textures/spr_icon_key.png",
+      "bytes": 954,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_level_current.png",
+      "file": "assets/textures/spr_icon_level_current.png",
+      "bytes": 290,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_key_gray.png",
+      "file": "assets/textures/spr_icon_key_gray.png",
+      "bytes": 595,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_level_end_in_group.png",
+      "file": "assets/textures/spr_icon_level_end_in_group.png",
+      "bytes": 286,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_level_passed.png",
+      "file": "assets/textures/spr_icon_level_passed.png",
+      "bytes": 298,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_level_locked.png",
+      "file": "assets/textures/spr_icon_level_locked.png",
+      "bytes": 297,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_pause.png",
+      "file": "assets/textures/spr_icon_pause.png",
+      "bytes": 813,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_icon_setting.png",
+      "file": "assets/textures/spr_icon_setting.png",
+      "bytes": 1512,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_tutorial_text.png",
+      "file": "assets/textures/spr_tutorial_text.png",
+      "bytes": 4055,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_slide_progress_bar.png",
+      "file": "assets/textures/spr_slide_progress_bar.png",
+      "bytes": 555,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_label_top.png",
+      "file": "assets/textures/spr_label_top.png",
+      "bytes": 5072,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_slide_progress_bar_fill.png",
+      "file": "assets/textures/spr_slide_progress_bar_fill.png",
+      "bytes": 400,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_ball_001.png",
+      "file": "assets/textures/tex_ball_001.png",
+      "bytes": 196577,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_slide_progress_bar_mask.png",
+      "file": "assets/textures/spr_slide_progress_bar_mask.png",
+      "bytes": 86,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_switch_inactive.png",
+      "file": "assets/textures/spr_switch_inactive.png",
+      "bytes": 6382,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_switch_active.png",
+      "file": "assets/textures/spr_switch_active.png",
+      "bytes": 7499,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/spr_text_tutorial.png",
+      "file": "assets/textures/spr_text_tutorial.png",
+      "bytes": 4371,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_ball_001_emissive.png",
+      "file": "assets/textures/tex_ball_001_emissive.png",
+      "bytes": 117890,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_ball_002.png",
+      "file": "assets/textures/tex_ball_002.png",
+      "bytes": 1320,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_confetti.jpg",
+      "file": "assets/textures/tex_confetti.jpg",
+      "bytes": 155,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_outerRay.png",
+      "file": "assets/textures/tex_outerRay.png",
+      "bytes": 7432,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_fx_circle.png",
+      "file": "assets/textures/tex_fx_circle.png",
+      "bytes": 22733,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_panel_direction_001.png",
+      "file": "assets/textures/tex_panel_direction_001.png",
+      "bytes": 5280,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_particle.jpg",
+      "file": "assets/textures/tex_particle.jpg",
+      "bytes": 355,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_road_001_emissive.png",
+      "file": "assets/textures/tex_road_001_emissive.png",
+      "bytes": 1151,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_road_001.png",
+      "file": "assets/textures/tex_road_001.png",
+      "bytes": 1152,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_road_001_roughness.png",
+      "file": "assets/textures/tex_road_001_roughness.png",
+      "bytes": 291,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_road_002.png",
+      "file": "assets/textures/tex_road_002.png",
+      "bytes": 134809,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_road_002_emissve.png",
+      "file": "assets/textures/tex_road_002_emissve.png",
+      "bytes": 130917,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_road_002.jpg",
+      "file": "assets/textures/tex_road_002.jpg",
+      "bytes": 19761,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_box_obstacle_001.glb",
+      "file": "assets/models/model_box_obstacle_001.glb",
+      "bytes": 1764,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/textures/tex_road_002_emissve.jpg",
+      "file": "assets/textures/tex_road_002_emissve.jpg",
+      "bytes": 16495,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/fonts/font_rounded.png",
+      "file": "assets/fonts/font_rounded.png",
+      "bytes": 79284,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:559360685161:web:3787d880569529f56cdef8/webConfig",
+      "file": "_external/firebase.googleapis.com/v1alpha/projects/-/apps/1_559360685161_web_3787d880569529f56cdef8/webConfig",
+      "bytes": 276,
+      "status": 200,
+      "type": "fetch",
+      "contentType": "application/json; charset=UTF-8"
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_001.glb",
+      "file": "assets/models/model_pipe_001.glb",
+      "bytes": 1876,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_002.glb",
+      "file": "assets/models/model_pipe_002.glb",
+      "bytes": 1876,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ball_004.glb",
+      "file": "assets/models/model_ball_004.glb",
+      "bytes": 13012,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_003.glb",
+      "file": "assets/models/model_pipe_003.glb",
+      "bytes": 11324,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ball_005.glb",
+      "file": "assets/models/model_ball_005.glb",
+      "bytes": 44876,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ball_003.glb",
+      "file": "assets/models/model_ball_003.glb",
+      "bytes": 13012,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_platform_jump_001.glb",
+      "file": "assets/models/model_platform_jump_001.glb",
+      "bytes": 5916,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ball_006.glb",
+      "file": "assets/models/model_ball_006.glb",
+      "bytes": 12004,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ball_obstacle_001.glb",
+      "file": "assets/models/model_ball_obstacle_001.glb",
+      "bytes": 13044,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_key_001.glb",
+      "file": "assets/models/model_key_001.glb",
+      "bytes": 5532,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ball_002.glb",
+      "file": "assets/models/model_ball_002.glb",
+      "bytes": 24596,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_bridge_001.glb",
+      "file": "assets/models/model_road_bridge_001.glb",
+      "bytes": 1808,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_coin_001.glb",
+      "file": "assets/models/model_coin_001.glb",
+      "bytes": 11364,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_obstacle_hammerhead_001.glb",
+      "file": "assets/models/model_obstacle_hammerhead_001.glb",
+      "bytes": 16120,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ring_001.glb",
+      "file": "assets/models/model_ring_001.glb",
+      "bytes": 27920,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_platform_life_bonus_001.glb",
+      "file": "assets/models/model_platform_life_bonus_001.glb",
+      "bytes": 3132,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_finish_001.glb",
+      "file": "assets/models/model_finish_001.glb",
+      "bytes": 27088,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_ball_001.glb",
+      "file": "assets/models/model_ball_001.glb",
+      "bytes": 24628,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_static_obstacle_bump.glb",
+      "file": "assets/models/model_static_obstacle_bump.glb",
+      "bytes": 3064,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_panel_direction_001.glb",
+      "file": "assets/models/model_panel_direction_001.glb",
+      "bytes": 4648,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_barrier_001.glb",
+      "file": "assets/models/model_barrier_001.glb",
+      "bytes": 3016,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_004.glb",
+      "file": "assets/models/model_pipe_004.glb",
+      "bytes": 9396,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_007.glb",
+      "file": "assets/models/model_pipe_007.glb",
+      "bytes": 6516,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_004_B.glb",
+      "file": "assets/models/model_pipe_004_B.glb",
+      "bytes": 7056,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_010.glb",
+      "file": "assets/models/model_pipe_010.glb",
+      "bytes": 19956,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_014.glb",
+      "file": "assets/models/model_pipe_014.glb",
+      "bytes": 9028,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_012.glb",
+      "file": "assets/models/model_pipe_012.glb",
+      "bytes": 12364,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_016.glb",
+      "file": "assets/models/model_pipe_016.glb",
+      "bytes": 4828,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_013.glb",
+      "file": "assets/models/model_pipe_013.glb",
+      "bytes": 6516,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_019.glb",
+      "file": "assets/models/model_pipe_019.glb",
+      "bytes": 6092,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_018.glb",
+      "file": "assets/models/model_pipe_018.glb",
+      "bytes": 6092,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_020.glb",
+      "file": "assets/models/model_pipe_020.glb",
+      "bytes": 94316,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_021_A.glb",
+      "file": "assets/models/model_pipe_021_A.glb",
+      "bytes": 4832,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_021_B.glb",
+      "file": "assets/models/model_pipe_021_B.glb",
+      "bytes": 3148,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_025.glb",
+      "file": "assets/models/model_pipe_025.glb",
+      "bytes": 4396,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_024.glb",
+      "file": "assets/models/model_pipe_024.glb",
+      "bytes": 26164,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_028.glb",
+      "file": "assets/models/model_pipe_028.glb",
+      "bytes": 42544,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_030.glb",
+      "file": "assets/models/model_pipe_030.glb",
+      "bytes": 7764,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_029.glb",
+      "file": "assets/models/model_pipe_029.glb",
+      "bytes": 51016,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_head.glb",
+      "file": "assets/models/model_pipe_head.glb",
+      "bytes": 3548,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_033.glb",
+      "file": "assets/models/model_pipe_033.glb",
+      "bytes": 10232,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_27.glb",
+      "file": "assets/models/model_pipe_27.glb",
+      "bytes": 3568,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_platform_001.glb",
+      "file": "assets/models/model_platform_001.glb",
+      "bytes": 4488,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_corner_002.glb",
+      "file": "assets/models/model_pipe_corner_002.glb",
+      "bytes": 4832,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_001.glb",
+      "file": "assets/models/model_road_001.glb",
+      "bytes": 3544,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_002.glb",
+      "file": "assets/models/model_road_002.glb",
+      "bytes": 2128,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_006.glb",
+      "file": "assets/models/model_road_006.glb",
+      "bytes": 5428,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_007.glb",
+      "file": "assets/models/model_road_007.glb",
+      "bytes": 4436,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_004.glb",
+      "file": "assets/models/model_road_004.glb",
+      "bytes": 4332,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_003.glb",
+      "file": "assets/models/model_road_003.glb",
+      "bytes": 9956,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_008_B.glb",
+      "file": "assets/models/model_road_008_B.glb",
+      "bytes": 3340,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_008_A.glb",
+      "file": "assets/models/model_road_008_A.glb",
+      "bytes": 1944,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_015.glb",
+      "file": "assets/models/model_road_015.glb",
+      "bytes": 6908,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_012.glb",
+      "file": "assets/models/model_road_012.glb",
+      "bytes": 16304,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_010.glb",
+      "file": "assets/models/model_road_010.glb",
+      "bytes": 26972,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_016.glb",
+      "file": "assets/models/model_road_016.glb",
+      "bytes": 4420,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_014.glb",
+      "file": "assets/models/model_road_014.glb",
+      "bytes": 16276,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_021.glb",
+      "file": "assets/models/model_road_021.glb",
+      "bytes": 4604,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_013.glb",
+      "file": "assets/models/model_road_013.glb",
+      "bytes": 15832,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_024.glb",
+      "file": "assets/models/model_road_024.glb",
+      "bytes": 7224,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_025.glb",
+      "file": "assets/models/model_road_025.glb",
+      "bytes": 5276,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_026.glb",
+      "file": "assets/models/model_road_026.glb",
+      "bytes": 4340,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_034.glb",
+      "file": "assets/models/model_road_034.glb",
+      "bytes": 6668,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_029.glb",
+      "file": "assets/models/model_road_029.glb",
+      "bytes": 8048,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_028.glb",
+      "file": "assets/models/model_road_028.glb",
+      "bytes": 10636,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_036.glb",
+      "file": "assets/models/model_road_036.glb",
+      "bytes": 4328,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_032.glb",
+      "file": "assets/models/model_road_032.glb",
+      "bytes": 2800,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_030.glb",
+      "file": "assets/models/model_road_030.glb",
+      "bytes": 5280,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_031.glb",
+      "file": "assets/models/model_road_031.glb",
+      "bytes": 3880,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_037.glb",
+      "file": "assets/models/model_road_037.glb",
+      "bytes": 5256,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_038.glb",
+      "file": "assets/models/model_road_038.glb",
+      "bytes": 4788,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_boost_002.glb",
+      "file": "assets/models/model_road_boost_002.glb",
+      "bytes": 6884,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_039_B.glb",
+      "file": "assets/models/model_pipe_039_B.glb",
+      "bytes": 7780,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_042.glb",
+      "file": "assets/models/model_pipe_042.glb",
+      "bytes": 14916,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_044.glb",
+      "file": "assets/models/model_pipe_044.glb",
+      "bytes": 6088,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_039.glb",
+      "file": "assets/models/model_pipe_039.glb",
+      "bytes": 11556,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_035.glb",
+      "file": "assets/models/model_road_035.glb",
+      "bytes": 3864,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_043.glb",
+      "file": "assets/models/model_pipe_043.glb",
+      "bytes": 10292,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_042_B.glb",
+      "file": "assets/models/model_pipe_042_B.glb",
+      "bytes": 12400,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_pipe_044_B.glb",
+      "file": "assets/models/model_pipe_044_B.glb",
+      "bytes": 5252,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_018.glb",
+      "file": "assets/models/model_road_018.glb",
+      "bytes": 7668,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_019.glb",
+      "file": "assets/models/model_road_019.glb",
+      "bytes": 13740,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_044.glb",
+      "file": "assets/models/model_road_044.glb",
+      "bytes": 5464,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://lagged.com/games/going-balls-v2/assets/models/model_road_043_B.glb",
+      "file": "assets/models/model_road_043_B.glb",
+      "bytes": 8612,
+      "status": 200,
+      "type": "xhr",
+      "contentType": ""
+    },
+    {
+      "url": "https://ep2.adtrafficquality.google/sodar/sodar2/255/runner.html",
+      "file": "_external/ep2.adtrafficquality.google/sodar/sodar2/255/runner.html",
+      "bytes": 14627,
+      "status": 200,
+      "type": "document",
+      "contentType": "text/html"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/aframe",
+      "file": "_external/www.google.com/recaptcha/api2/aframe",
+      "bytes": 829,
+      "status": 200,
+      "type": "document",
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+      "file": "_external/ep2.adtrafficquality.google/sodar/sodar2.js",
+      "bytes": 21546,
+      "status": 200,
+      "type": "script",
+      "contentType": "text/javascript"
+    },
+    {
+      "url": "https://lagged.com/925q/fVe6gpqOzUyLHloHR6iYE7hCCbCIJGC9-GEyPecN34j_2em_",
+      "file": "925q/fVe6gpqOzUyLHloHR6iYE7hCCbCIJGC9-GEyPecN34j_2em_",
+      "bytes": 460808,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript; charset=UTF-8"
+    }
+  ],
+  "verification": {
+    "checkedAt": "2026-07-22T10:20:58.064Z",
+    "navigationError": null,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "pageErrors": [],
+    "failedAssets": [
+      "https://www.google-analytics.com/g/collect?v=2&tid=G-985X2GJWDB&gtm=45je67k1v9193266022za200zd9193266022&_p=1784715644520&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYzg1YT&_fid=cqEOYz5zmjYGhEcirpLqS7&are=1&cid=1455955395.1784715647&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.129%7CMicrosoft%2520Edge%3B150.0.4078.83&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~118395334~118897920~118897930~119773332~119896802&sid=1784715647&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fgoing-balls%2Findex.html&dt=Going%20Balls&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.origin=firebase&tfd=2962 :: net::ERR_ABORTED",
+      "https://ad.doubleclick.net/ccm/s/collect?auid=1769084111.1784715648&gtm=45be67k1v9102186901za200zb9193266022zd9193266022xec :: net::ERR_ABORTED",
+      "https://www.google.com/ccm/collect?rcb=9&frm=0&auid=1769084111.1784715648&dt=Going%20Balls&en=page_view&dl=http%3A%2F%2F127.0.0.1%3A57689%2Fgoing-balls%2Findex.html&scrsrc=www.googletagmanager.com&rnd=369889405.1784715648&navt=n&npa=0&did=dYzg1YT&gdid=dYzg1YT&gtm=45be67k1v9102186901za200zb9193266022zd9193266022xec&gcs=G1--&gcd=13l3l3R3l5l1&dma=0&tag_exp=115938466~115938468~118897920~118897930~118981136~119773332~119896802~119948853&apve=1&apvf=f&apvc=1&tids=AW-1055364430&tid=AW-1055364430&tft=1784715647605&tfd=3108&fmt=8 :: net::ERR_ABORTED",
+      "https://www.google.com/rmkt/collect/1055364430/?random=1784715647578&cv=11&fst=1784715647578&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be67k1v9102186901za200zb9193266022zd9193266022xec&gcd=13l3l3R3l5l1&dma=0&tag_exp=115938466~115938468~118897920~118897930~118981136~119773332~119896802~119948853&u_w=1280&u_h=720&url=http%3A%2F%2F127.0.0.1%3A57689%2Fgoing-balls%2Findex.html&rcb=9&frm=0&tiba=Going%20Balls&did=dYzg1YT&gdid=dYzg1YT&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1769084111.1784715648&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.129%7CMicrosoft%2520Edge%3B150.0.4078.83&uamb=0&uam=&uap=Windows&uapv=19.0.0&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5 :: net::ERR_ABORTED",
+      "https://www.google-analytics.com/g/collect?v=2&tid=G-985X2GJWDB&gtm=45je67k1v9193266022za200zd9193266022&_p=1784715644520&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYzg1YT&_eu=AAAAAAQ&_fid=cqEOYz5zmjYGhEcirpLqS7&are=1&cid=1455955395.1784715647&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.129%7CMicrosoft%2520Edge%3B150.0.4078.83&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=2&tag_exp=115938466~115938468~118395334~118897920~118897930~119773332~119896802&sid=1784715647&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fgoing-balls%2Findex.html&dt=Going%20Balls&en=game_open&_ee=1&ep.origin=firebase&ep.platform=desktop&ep.browser_name=chrome&_et=2&tfd=3387 :: net::ERR_ABORTED",
+      "https://www.google-analytics.com/g/collect?v=2&tid=G-985X2GJWDB&gtm=45je67k1v9193266022za200zd9193266022&_p=1784715644520&gcs=G1--&gcd=13l3l3R3l5l1&npa=0&dma=0&gdid=dYzg1YT&_eu=AAAAAAQ&_fid=cqEOYz5zmjYGhEcirpLqS7&are=1&cid=1455955395.1784715647&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.129%7CMicrosoft%2520Edge%3B150.0.4078.83&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&tag_exp=115938466~115938468~118395334~118897920~118897930~119773332~119896802&sid=1784715647&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fgoing-balls%2Findex.html&dt=Going%20Balls&_s=3&tfd=8402 :: net::ERR_ABORTED"
+    ],
+    "remoteRequests": [
+      "https://lagged.com/api/rev-share/devmode.css",
+      "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:559360685161:web:3787d880569529f56cdef8/webConfig",
+      "https://firebaseinstallations.googleapis.com/v1/projects/rolling-ball-h5/installations",
+      "https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-985X2GJWDB",
+      "https://www.googletagmanager.com/gtag/js?id=AW-1055364430&cx=c&gtm=4e67k1",
+      "https://www.google-analytics.com/g/collect?v=2&tid=G-985X2GJWDB&gtm=45je67k1v9193266022za200zd9193266022&_p=1784715644520&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYzg1YT&_fid=cqEOYz5zmjYGhEcirpLqS7&are=1&cid=1455955395.1784715647&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.129%7CMicrosoft%2520Edge%3B150.0.4078.83&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~118395334~118897920~118897930~119773332~119896802&sid=1784715647&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fgoing-balls%2Findex.html&dt=Going%20Balls&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.origin=firebase&tfd=2962",
+      "https://ad.doubleclick.net/ccm/s/collect?auid=1769084111.1784715648&gtm=45be67k1v9102186901za200zb9193266022zd9193266022xec",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1055364430/?random=1784715647578&cv=11&fst=1784715647578&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be67k1v9102186901za200zb9193266022zd9193266022xec&gcd=13l3l3R3l5l1&dma=0&tag_exp=115938466~115938468~118897920~118897930~118981136~119773332~119896802~119948853&u_w=1280&u_h=720&url=http%3A%2F%2F127.0.0.1%3A57689%2Fgoing-balls%2Findex.html&rcb=9&frm=0&tiba=Going%20Balls&did=dYzg1YT&gdid=dYzg1YT&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1769084111.1784715648&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.129%7CMicrosoft%2520Edge%3B150.0.4078.83&uamb=0&uam=&uap=Windows&uapv=19.0.0&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+      "https://www.google.com/rmkt/collect/1055364430/?random=1784715647578&cv=11&fst=1784715647578&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be67k1v9102186901za200zb9193266022zd9193266022xec&gcd=13l3l3R3l5l1&dma=0&tag_exp=115938466~115938468~118897920~118897930~118981136~119773332~119896802~119948853&u_w=1280&u_h=720&url=http%3A%2F%2F127.0.0.1%3A57689%2Fgoing-balls%2Findex.html&rcb=9&frm=0&tiba=Going%20Balls&did=dYzg1YT&gdid=dYzg1YT&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1769084111.1784715648&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.129%7CMicrosoft%2520Edge%3B150.0.4078.83&uamb=0&uam=&uap=Windows&uapv=19.0.0&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "https://www.google.com/ccm/collect?rcb=9&frm=0&auid=1769084111.1784715648&dt=Going%20Balls&en=page_view&dl=http%3A%2F%2F127.0.0.1%3A57689%2Fgoing-balls%2Findex.html&scrsrc=www.googletagmanager.com&rnd=369889405.1784715648&navt=n&npa=0&did=dYzg1YT&gdid=dYzg1YT&gtm=45be67k1v9102186901za200zb9193266022zd9193266022xec&gcs=G1--&gcd=13l3l3R3l5l1&dma=0&tag_exp=115938466~115938468~118897920~118897930~118981136~119773332~119896802~119948853&apve=1&apvf=f&apvc=1&tids=AW-1055364430&tid=AW-1055364430&tft=1784715647605&tfd=3108&fmt=8",
+      "https://www.google.com/pagead/1p-user-list/1055364430/?random=1784715647578&cv=11&fst=1784714400000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be67k1v9102186901za200zb9193266022zd9193266022xec&gcd=13l3l3R3l5l1&dma=0&tag_exp=115938466~115938468~118897920~118897930~118981136~119773332~119896802~119948853&u_w=1280&u_h=720&url=http%3A%2F%2F127.0.0.1%3A57689%2Fgoing-balls%2Findex.html&rcb=9&frm=0&tiba=Going%20Balls&did=dYzg1YT&gdid=dYzg1YT&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1769084111.1784715648&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.129%7CMicrosoft%2520Edge%3B150.0.4078.83&uamb=0&uam=&uap=Windows&uapv=19.0.0&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS6wEAEQoqgb7BFhTOgzqu09hLfcroohKaNuk468aClbTN3e8r_8nV1AI_i8_5uKTOAbxnQRMW-r5M4_Pp8ewz9z3f8lwyXpYLA85F3x53hewOEI9mCgsGH5UFqPQ7A0WnX_SjWj8T-UtBz-TkHge4U342oHVT6x6EkXo0uyYq2wMYv7zgyak5JQen0Xp00-kk8yR716zpvMvB743URwFgupjor5tb5PedzbEiDOMAAXIpBQSPxRnlKYU4hb-Hp7D1hT-59BimQZYpLffTzTmfbADWeLOMLlIH7RGHfiMmN4uxOaZzdRQiZfCzIQvo&random=1990186041&rmt_tld=0&ipr=y",
+      "https://www.google.com.vn/pagead/1p-user-list/1055364430/?random=1784715647578&cv=11&fst=1784714400000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be67k1v9102186901za200zb9193266022zd9193266022xec&gcd=13l3l3R3l5l1&dma=0&tag_exp=115938466~115938468~118897920~118897930~118981136~119773332~119896802~119948853&u_w=1280&u_h=720&url=http%3A%2F%2F127.0.0.1%3A57689%2Fgoing-balls%2Findex.html&rcb=9&frm=0&tiba=Going%20Balls&did=dYzg1YT&gdid=dYzg1YT&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1769084111.1784715648&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.129%7CMicrosoft%2520Edge%3B150.0.4078.83&uamb=0&uam=&uap=Windows&uapv=19.0.0&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS6wEAEQoqgb7BFhTOgzqu09hLfcroohKaNuk468aClbTN3e8r_8nV1AI_i8_5uKTOAbxnQRMW-r5M4_Pp8ewz9z3f8lwyXpYLA85F3x53hewOEI9mCgsGH5UFqPQ7A0WnX_SjWj8T-UtBz-TkHge4U342oHVT6x6EkXo0uyYq2wMYv7zgyak5JQen0Xp00-kk8yR716zpvMvB743URwFgupjor5tb5PedzbEiDOMAAXIpBQSPxRnlKYU4hb-Hp7D1hT-59BimQZYpLffTzTmfbADWeLOMLlIH7RGHfiMmN4uxOaZzdRQiZfCzIQvo&random=1990186041&rmt_tld=1&ipr=y",
+      "https://www.google-analytics.com/g/collect?v=2&tid=G-985X2GJWDB&gtm=45je67k1v9193266022za200zd9193266022&_p=1784715644520&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYzg1YT&_eu=AAAAAAQ&_fid=cqEOYz5zmjYGhEcirpLqS7&are=1&cid=1455955395.1784715647&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.129%7CMicrosoft%2520Edge%3B150.0.4078.83&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=2&tag_exp=115938466~115938468~118395334~118897920~118897930~119773332~119896802&sid=1784715647&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fgoing-balls%2Findex.html&dt=Going%20Balls&en=game_open&_ee=1&ep.origin=firebase&ep.platform=desktop&ep.browser_name=chrome&_et=2&tfd=3387",
+      "https://www.google-analytics.com/g/collect?v=2&tid=G-985X2GJWDB&gtm=45je67k1v9193266022za200zd9193266022&_p=1784715644520&gcs=G1--&gcd=13l3l3R3l5l1&npa=0&dma=0&gdid=dYzg1YT&_eu=AAAAAAQ&_fid=cqEOYz5zmjYGhEcirpLqS7&are=1&cid=1455955395.1784715647&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.129%7CMicrosoft%2520Edge%3B150.0.4078.83&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&tag_exp=115938466~115938468~118395334~118897920~118897930~119773332~119896802&sid=1784715647&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fgoing-balls%2Findex.html&dt=Going%20Balls&_s=3&tfd=8402",
+      "https://www.google-analytics.com/g/collect?v=2&tid=G-985X2GJWDB&gtm=45je67k1v9193266022za200zd9193266022&_p=1784715644520&gcs=G1--&gcd=13l3l3R3l5l1&npa=0&dma=0&gdid=dYzg1YT&_eu=AAAAAAQ&_fid=cqEOYz5zmjYGhEcirpLqS7&are=1&cid=1455955395.1784715647&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.129%7CMicrosoft%2520Edge%3B150.0.4078.83&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=4&tag_exp=115938466~115938468~118395334~118897920~118897930~119773332~119896802&sid=1784715647&sct=1&seg=1&dl=http%3A%2F%2F127.0.0.1%2Fgoing-balls%2Findex.html&dt=Going%20Balls&en=user_engagement&ep.origin=firebase&_et=10019&tfd=13552"
+    ],
+    "status": "done"
+  }
+}
