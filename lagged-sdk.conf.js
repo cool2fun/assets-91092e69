@@ -1,7 +1,9 @@
 /* eslint-disable camelcase */
 (() => {
   window.LAGGED_SDK_CONFIG = {
-    SHOW_ADS     : true,
+    // The Apps Script embed has no Lagged parent ad bridge. Disabling ads keeps
+    // the interstitial callback synchronous so the Continue flow cannot stall.
+    SHOW_ADS     : false,
     DEV_ID       : "lagdev_2",
     PUBLISHER_ID : "ca-pub-8999528956543364",
     // For achievements
